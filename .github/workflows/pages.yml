@@ -25,7 +25,7 @@ jobs:
         node-version: 22.x
         cache: 'npm'
     - run: npm ci
-    - run: npm run build
+    - run: npm run build -- --base=/NSSM/
     - name: Setup Pages
       uses: actions/configure-pages@v5
     - name: Upload artifact
