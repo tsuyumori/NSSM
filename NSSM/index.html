@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>nssm</title>
+    <link href="/src/style.css" rel="stylesheet">
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <audio id="pulse" src="src/assets/tick.wav"></audio>
+    <div class="flex w-full h-screen flex-row">
+      <div class="size-14 grow-1 max-md:hidden">
+        <button class="btn btn-primary" data-playing="false" role="switch" aria-checked="false">
+          <span>Play/Pause</span>
+        </button>
+        <button class="btn btn-primary" onclick="setup();" >
+          <span>Setup</span>
+        </button>
+        <input type="range" id="volume" min="0" max="2" value="1" step="0.01" />
+      </div>
+      <div class="divider divider-horizontal max-md:hidden"></div>
+      <div class="size-14 grow-3">
+        <div class="flex flex-col items-center">
+          <div class="grow-1"></div>
+          <div class="grow-4">
+            <div class="relative w-full">
+  <svg viewBox="0 0 120 120" class="w-full h-full">
+    <!-- Background -->
+    <circle
+      cx="60"
+      cy="60"
+      r="48"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="5"
+      opacity="0.12"
+    />
+
+    <!-- Progress transform="rotate(-90 60 60)" -->
+    <circle
+      id="test"
+      cx="60"
+      cy="60"
+      r="48"
+      fill="none"
+      stroke="#6366f1"
+      stroke-width="5"
+      stroke-linecap="round"
+      transform="rotate(-90 60 60)"
+      pathLength="1"
+    />
+  </svg>
+
+  <!-- Center content -->
+  <div class="absolute inset-0 flex items-center justify-center">
+    <span class="text-3xl font-bold" id="next">4</span>
+  </div>
+</div>
+          </div>
+          <div class="grow-4"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

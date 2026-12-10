@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+#test {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0.999;
+    transition: stroke-dashoffset;
+    transition-timing-function: linear;
+}
